@@ -5,6 +5,7 @@ It fits the rule-selection methods (PSG-M and baselines) on the chosen dataset a
 
 Github repository: https://github.com/qchau0202/churn-rule-explorer  
 Full report: [report/523k0002_523k0013_523k0026_report.pdf](report/523k0002_523k0013_523k0026_report.pdf)
+Demo link: https://churn-rule-explorer.streamlit.app/
 
 ### Group 1:
 - Ly Hung Quoc Chau - 523k0002
