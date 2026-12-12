@@ -1,0 +1,4 @@
+rule,train_precision,test_precision,test_coverage,new_test_churners,cumulative_recall
+InternetService=Fiber optic & Contract=Month-to-month,0.551,0.527,0.299,222,0.594
+tenure=Q1 & TechSupport=No & StreamingMovies=Yes,0.733,0.662,0.046,7,0.612
+SeniorCitizen=Yes & tenure=Q1,0.695,0.667,0.043,10,0.639
